@@ -67,6 +67,34 @@ The STL files for the 3D-printed Seeeduino case can be found on [morse-code-usbh
 ![image](https://github.com/user-attachments/assets/a50c0f38-e94b-45de-b255-eb27cef3a264)
 
 
+Flashing binary firmware
+------------------------
+
+Binary firmware files are available in [Releases](./releases). There are two options for uploading code to XIAO SAMD21:
+
+1) Flashing firmware.bin with the BOSSA tool.
+2) Using UF2 Bootloader
+
+### Flashing with the BOSSA tool
+
+Flashing tool is avalable at https://shumatech.com/web/products/bossa
+
+Tested with command line bossac version 1.7.0 installed with PlatformIO
+```console
+bossac -e -w -v -b -R firmware.bin
+```
+Newer GUI versions are not tested.
+
+Reset to Bootloader (see below) is required when reflashing previously installed firmware and bossac fails, because upload port is unavailable.
+
+### Using UF2 Bootloader
+
+Reset XIAO to bootloader mode: https://wiki.seeedstudio.com/noport_upload_fails/#enter-bootloader-mode
+An USB drive named Arduino appears, upload file CURRENT.UF2 there. XIAO will restart and run the uploaded firmware.
+
+The file CURRENT.UF2 is configured in paddle mode, keyboard emulation, sending `[` and  `]` as events. (Tested with vband and vail.)
+
+
 Visual Code and PlatformIO
 -------------------------
 
