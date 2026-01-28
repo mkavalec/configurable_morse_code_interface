@@ -70,7 +70,7 @@ The STL files for the 3D-printed Seeeduino case can be found on [morse-code-usbh
 Flashing binary firmware
 ------------------------
 
-Binary firmware files are available in [Releases](./releases). There are two options for uploading code to XIAO SAMD21:
+Binary firmware files are available in [Releases](/releases). There are two options for uploading code to XIAO SAMD21:
 
 1) Flashing firmware.bin with the BOSSA tool.
 2) Using UF2 Bootloader
